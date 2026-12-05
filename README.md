@@ -1,12 +1,11 @@
+[README (1).md](https://github.com/user-attachments/files/35907377/README.1.md)
+<!-- Upload orders-demo.png, case-history-demo.png and settings-demo.png to the repository root BEFORE updating README.md. -->
+# حساب‌یار · Hesabyar
+
 <p align="center"><strong>مدیریت ساده حساب‌ها، سفارش‌ها، کارها و بانک — روی ویندوز شما</strong><br>
 A lightweight local workspace for accounts, orders, tasks, and bank-ledger tracking.</p>
 
-<p align="center">
-  <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square&logo=windows" />
-  <img alt="64-bit" src="https://img.shields.io/badge/Platform-x64-536271?style=flat-square" />
-  <img alt="Beta" src="https://img.shields.io/badge/Status-Public%20Beta-D18B35?style=flat-square" />
-  <img alt="Local data" src="https://img.shields.io/badge/Data-Local%20%26%20encrypted-21796B?style=flat-square" />
-</p>
+<p align="center"><strong>Windows 10/11 · x64 · Public Beta · Local encrypted storage</strong></p>
 
 <p align="center">
 <a href="https://github.com/trippleskill/Hesabyar/releases/tag/v1.0.0-beta"><strong>⬇️ دانلود نسخه ویندوز / Download for Windows</strong></a>
@@ -28,16 +27,16 @@ A lightweight local workspace for accounts, orders, tasks, and bank-ledger track
 
 **سفارش‌ها و مانده‌ها · Orders and balances**
 
-![Hesabyar orders dashboard showing example balances, status filters and cards](docs/screenshots/orders-demo.png)
+![Hesabyar orders dashboard showing example balances, status filters and cards](orders-demo.png)
 
 **تاریخچه پرونده · Case history, receipts and notes**
 
-![Hesabyar two-column case history with example invoices, payments and messages](docs/screenshots/case-history-demo.png)
+![Hesabyar two-column case history with example invoices, payments and messages](case-history-demo.png)
 
 <details>
 <summary><strong>نمایش تنظیمات و رنگ‌بندی / View settings and themes</strong></summary>
 
-![Hesabyar personal settings and interface color choices](docs/screenshots/settings-demo.png)
+![Hesabyar personal settings and interface color choices](settings-demo.png)
 
 </details>
 
@@ -86,7 +85,7 @@ A lightweight local workspace for accounts, orders, tasks, and bank-ledger track
 - اجرای فایل نهایی روی همه نسخه‌های ویندوز و ارزیابی نفوذ امنیتی توسط شخص ثالث هنوز به‌طور کامل انجام نشده است.
 - برخی فونت‌ها ممکن است هنگام دسترسی به اینترنت از Google Fonts بارگذاری شوند. عملکرد اصلی برنامه وابسته به سرویس حسابداری ابری نیست.
 
-برای گزارش اشکال بدون اطلاعات محرمانه از [Issues](https://github.com/trippleskill/Hesabyar/issues) استفاده کنید؛ برای موارد حساس، راهنمای [SECURITY.md](SECURITY.md) را بخوانید. **رمز، تصویر رسید واقعی، شماره حساب، نام یا شماره تماس مشتری را در Issue عمومی قرار ندهید.**
+برای گزارش اشکال بدون اطلاعات محرمانه از [Issues](https://github.com/trippleskill/Hesabyar/issues) استفاده کنید؛ برای موارد حساس، از انتشار اطلاعات محرمانه خودداری کنید و ابتدا از طریق یک کانال خصوصی با نگهدارنده پروژه ارتباط بگیرید. **رمز، تصویر رسید واقعی، شماره حساب، نام یا شماره تماس مشتری را در Issue عمومی قرار ندهید.**
 
 ---
 
@@ -133,7 +132,7 @@ Your records and local backups are created beside the executable in `Data/` and 
 - This beta has **not** undergone a complete independent security assessment or exhaustive compatibility testing on real Windows machines.
 - Some interface fonts may load from Google Fonts when online; core record-keeping does not require an online account.
 
-To report non-sensitive bugs, use [GitHub Issues](https://github.com/trippleskill/Hesabyar/issues). For sensitive concerns, see [SECURITY.md](SECURITY.md). Please do not attach real customer files or secrets to public issues.
+To report non-sensitive bugs, use [GitHub Issues](https://github.com/trippleskill/Hesabyar/issues). Do not post sensitive details publicly; contact the project maintainer privately before sharing any confidential information. Please do not attach real customer files or secrets to public issues.
 
 ---
 
