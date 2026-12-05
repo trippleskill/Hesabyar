@@ -1,7 +1,3 @@
-[README (1).md](https://github.com/user-attachments/files/35907377/README.1.md)
-<!-- Upload orders-demo.png, case-history-demo.png and settings-demo.png to the repository root BEFORE updating README.md. -->
-# حساب‌یار · Hesabyar
-
 <p align="center"><strong>مدیریت ساده حساب‌ها، سفارش‌ها، کارها و بانک — روی ویندوز شما</strong><br>
 A lightweight local workspace for accounts, orders, tasks, and bank-ledger tracking.</p>
 
